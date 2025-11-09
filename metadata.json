@@ -1,0 +1,5 @@
+{
+  "name": "Predicción de Ventas",
+  "description": "Una aplicación web interactiva para cargar datos, construir un modelo de regresión múltiple y predecir ventas.",
+  "requestFramePermissions": []
+}
